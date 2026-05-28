@@ -1,0 +1,16 @@
+{
+  "name": "chatbot-backend",
+  "version": "1.0.0",
+  "description": "Backend server for College Chatbot Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mongoose": "^9.6.3",
+    "xlsx": "^0.18.5"
+  }
+}

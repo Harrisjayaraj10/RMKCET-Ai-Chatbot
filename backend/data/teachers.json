@@ -1,0 +1,86 @@
+[
+  {
+    "id": "TCH001",
+    "email": "arthidevaraniece@rmkcet.ac.in",
+    "password": "9677726365",
+    "name": "ARTHI DEVARANI P",
+    "phone": "9677726365",
+    "role": "teacher",
+    "designation": "Assistant Professor",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  },
+  {
+    "id": "TCH002",
+    "email": "inbamalarece@rmkcet.ac.in",
+    "password": "9444661095",
+    "name": "INBA MALAR T M",
+    "phone": "9444661095",
+    "role": "teacher",
+    "designation": "Professor",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  },
+  {
+    "id": "TCH003",
+    "email": "vijayanandh.r@rmkcet.ac.in",
+    "password": "8072234400",
+    "name": "R.Vijay Anandh",
+    "phone": "8072234400",
+    "role": "teacher",
+    "designation": "Associate Professor",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  },
+  {
+    "id": "TCH004",
+    "email": "muthumanickam@rmkcet.ac.in",
+    "password": "9962719921",
+    "name": "Muthumanickam S",
+    "phone": "9962719921",
+    "role": "teacher",
+    "designation": "Professor",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  },
+  {
+    "id": "TCH005",
+    "email": "sudharsanam.v@rmkcet.ac.in",
+    "password": "9597518610",
+    "name": "Sudharsanam V",
+    "phone": "9597518610",
+    "role": "teacher",
+    "designation": "Assistant Professor",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  },
+  {
+    "id": "TCH006",
+    "email": "hod.ece@rmkcet.ac.in",
+    "password": "98979797979",
+    "name": "Gangatharan ",
+    "phone": "98979797979",
+    "role": "teacher",
+    "designation": "HOD-ECE",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  },
+  {
+    "id": "TCH007",
+    "email": "principle@rmkcet.ac.in",
+    "password": "47476839468",
+    "name": "Suresh Kumar",
+    "phone": "47476839468",
+    "role": "teacher",
+    "designation": "Principle",
+    "department": "Electronics & Communication Engineering",
+    "courses": 4,
+    "students": 121
+  }
+]
